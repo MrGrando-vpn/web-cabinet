@@ -77,7 +77,7 @@ async def on_text_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "• Показать статистику 📊\n"
             "• Загрузить конфиг 📂\n"
             "• Настройки ⚙️\n"
-            "За помощью обращаться к @vpn_vendor\n"
+            "За помощью обращаться к @MrGrando\n"
             "Также доступны слэш-команды /help, /setting, /set_config, /metrics, /logout",
             reply_markup=get_authorized_keyboard()
         )

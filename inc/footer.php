@@ -10,7 +10,7 @@
         <div class="footer-center">
             © <?php echo date('Y'); ?> VPN Panel v<?php echo SITE_VERSION; ?>
             &nbsp;|&nbsp;
-            <a href="https://t.me/vpn_vendor" target="_blank" class="footer-link">
+            <a href="https://t.me/MrGrando" target="_blank" class="footer-link">
                 Поддержка в Telegram
             </a>
         </div>

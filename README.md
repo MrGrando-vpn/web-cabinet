@@ -3,7 +3,7 @@
 # Установка
 Чтобы установить локальный сайт на сервер введите сначала (устанавливается через другой скрипт):
 ```bash
-wget https://raw.githubusercontent.com/vpn-vendor/vpn/main/vpn.sh -O vpn.sh && sudo bash vpn.sh
+wget https://raw.githubusercontent.com/MrGrando-vpn/vpn/main/vpn.sh -O vpn.sh && sudo bash vpn.sh
 ```
 
 Но если вдруг вы хотите проигнорировать создание нужных файлов, назначение прав и прочее тогда можно сделать вот так.
@@ -16,7 +16,7 @@ sudo rm -r /var/www/html
 cd /var/www/
 ```
 ```bash
-sudo git clone https://github.com/vpn-vendor/web-cabinet.git /var/www/html
+sudo git clone https://github.com/MrGrando-vpn/web-cabinet.git /var/www/html
 ```
 Чтобы войти на него перейдите по своему локальному адресу  http://192.168.X.X/ из компьютера в локальной сети
 
@@ -33,4 +33,4 @@ sudo git clone https://github.com/vpn-vendor/web-cabinet.git /var/www/html
 
 Есть VPN-конфигурации для ваших linux серверов, а также Windows/MacOs и Android/Ios.
 
-Обращайтесь за помощью/вопросами в телеграмм - https://t.me/vpn_vendor
+Обращайтесь за помощью/вопросами в телеграмм - https://t.me/MrGrando
